@@ -200,7 +200,6 @@ class _MyHomeScreenState extends State<MyHomeScreen>
 
                       const SizedBox(height: 25),
 
-                      // 🔹 Auto Display Crack Time Instead of Button
                       if (controller.password.isNotEmpty)
                         Column(
                           children: [
